@@ -1,4 +1,5 @@
 * [Welcome](https://github.com/k390983/cmd.h/wiki#welcome-to-the-cmdh-wiki)
+* [Examples(wip)](https://github.com/k390983/cmd.h/wiki/Examples)
 * [Functions](https://github.com/k390983/cmd.h/wiki/Functions)
   * [SetColor](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
   * [CursorVisibility](https://github.com/k390983/cmd.h/wiki/Functions#cursorvisibility-int-visibility)
@@ -15,3 +16,4 @@
   * [CleanCanvas](https://github.com/k390983/cmd.h/wiki/Functions#cleancanvasint-color)
   * [Draw](https://github.com/k390983/cmd.h/wiki/Functions#drawint-texture-int-xpos-int-ypos)
   * [Display](https://github.com/k390983/cmd.h/wiki/Functions#display)
+* [Texture Editor(wip)](https://github.com/k390983/cmd.h/wiki/Texture-Editor)
