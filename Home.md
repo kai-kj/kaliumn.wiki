@@ -1,4 +1,4 @@
-###### Welcome to the cmd.h Wiki!
+### Welcome to the cmd.h Wiki!
 
 Please link the winmm.dll library (for [mingw](http://www.mingw.org/) add `-lwinmm`).
 Demos are included in the "demos" folder
