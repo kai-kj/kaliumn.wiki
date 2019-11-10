@@ -1,31 +1,19 @@
-----
+# Welcome to the cmd.h Wiki
 
-# cmd.h
-
-----
-
-v0.13(2019-11-01)
-
-> ※Please include windows.h and link the winmm.dll library (for MinGW add `-lwinmm`).
-
-##### Table Of Contents
-
-* [ConsoleColour()](#consolecolour-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
-* [CursorVisibility()](#cursorvisibility-int-visibility)
-* [CursorPosition()](#cursorposition-int-x-int-y)
-* [Startup()](#start-upintwidth-int-height-char-title100)
-* [PlayAudio()](#playaudio-char-path100-int-repeat)
-* [PauseAudio()](#pauseaudio-char-path100)
-* [ResumeAudio()](#resumeaudio-char-path100)
-* [StopAudio()](##stopaudio-char-path100)
+Please link the winmm.dll library (for [mingw](http://www.mingw.org/) add `-lwinmm`).
+Demos are included in the "demos" folder
+See "colors.png" for colors
+Use the Texture Editor included in the "TextureEditor" folder to make sprites
 
 ----
 
-### ConsoleColour (int foreground, int background, int foreground_intensity, int background_intensity)
 
-Sets console text colour using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
-![cmd_colours](cmd_colours.png)
+### SetColor (int foreground, int background, int foreground_intensity, int background_intensity)
+
+Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
+
+![cmd_colors](cmd_colors.png)
 
 | *int* foreground (default: White) |
 | --------------------------------- |
@@ -59,9 +47,9 @@ Sets console text colour using [SetConsoleTextAttribute()](https://docs.microsof
 | 0: False                                    |
 | 1: True                                     |
 
-
-
 ----
+
+
 
 ### CursorVisibility (int visibility)
 
@@ -74,7 +62,9 @@ Changes console cursor visibility using [SetConsoleCursorInfo()](https://docs.mi
 
 ----
 
-### CursorPosition (int x, int y)
+
+
+### SetCursorPosition (int x, int y)
 
 Changes cursor position using [SetConsoleCursorPosition()](https://docs.microsoft.com/en-us/windows/console/setconsolecursorposition) [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
@@ -87,6 +77,8 @@ Changes cursor position using [SetConsoleCursorPosition()](https://docs.microsof
 | y coord (>= 0)       |
 
 ----
+
+
 
 ### Startup (int width, int height, char title[100])
 
@@ -106,13 +98,39 @@ Changes the screen size, hides the cursor, sets the console encoding to utf-8 an
 
 ----
 
+
+
+### ScreenSize(int width, int height)
+Changes the screen size
+
+| int width (default: 0)     |
+| ---- |
+| window width (characters)     |
+
+| int height (default: 0)     |
+| ---- |
+| window height (characters)     |
+
+----
+
+### ScreenTitle(char title[100])
+Changes the screen title
+
+| char title     |
+| ---- |
+| console title     |
+
+----
+
+
+
 ### PlayAudio (char path[100], int repeat)
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to play sounds.
 
-| *char* path             |
-| ----------------------- |
-| path to audio file(mp3) |
+| *char* path              |
+| ------------------------ |
+| path to audio file (mp3) |
 
 | *int* repeat (default: 0) |
 | ------------------------- |
@@ -121,30 +139,134 @@ Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd75716
 
 ----
 
+
+
 ### PauseAudio (char path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to pause sounds.
 
-| *char* path             |
-| ----------------------- |
-| path to audio file(mp3) |
+| *char* path              |
+| ------------------------ |
+| path to audio file (mp3) |
 
 ----
+
+
 
 ### ResumeAudio (char path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to resume paused sounds.
 
-| *char* path             |
-| ----------------------- |
-| path to audio file(mp3) |
+| *char* path              |
+| ------------------------ |
+| path to audio file (mp3) |
 
 ----
+
+
 
 ### StopAudio (char path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to stop paused sounds.
 
+| *char* path              |
+| ------------------------ |
+| path to audio file (mp3) |
+
+----
+
+
+
+### *LoadTexture(char path[100])
+
+Loads texture to *int to be drawn by Draw()
+Textures can be drawn using the TextureEditor Tool
+
+> **Texture format** (* = space)
+>
+> ```
+> height,*width
+>   [pixel 0, 0]*[pixel 1, 0]*[pixel 2, 0]* 
+>   [pixel 0, 1]*[pixel 1, 1]*[pixel 2, 1]*  . . .
+>   [pixel 0, 2]*[pixel 1, 2]*[pixel 2, 2]* 
+>                    .
+>                    .
+>                    .
+> ```
+>
+> | height            |
+> | ----------------- |
+> | height of texture |
+>
+> | width            |
+> | ----------------- |
+> | width of texture |
+> 
+> | [pixel x, y]  (99: transparent)                              |
+> | ------------------------------------------------------------ |
+> | color code for pixel `first digit: color` `second digit: intensity` |
+>
+
 | *char* path             |
 | ----------------------- |
-| path to audio file(mp3) |
+| path to file |
+
+----
+
+
+
+### InitCanvas(int width, int height, int color)
+
+Initializes canvas to be displayed to the console
+
+|int width      |
+| ---- |
+|width of canvas      |
+
+|int height      |
+| ---- |
+|height of canvas      |
+
+|int color      |
+| ---- |
+|background color for canvas      |
+
+----
+
+
+
+### CleanCanvas(int color)
+
+Cleans canvas
+
+| int color                   |
+| --------------------------- |
+| background color for canvas |
+
+----
+
+
+
+ ### Draw(int *texture, int xPos, int yPos)
+
+ Draws texture to canvas (use between ClearCanvas() and Display())
+
+| int *texture     |
+| ---- |
+| texture to be drawn to canvas     |
+
+|int xPos      |
+| ---- |
+| x position `(The top left corner is the origin)`  |
+
+| int yPos     |
+| ---- |
+|x position `(The top left corner is the origin)      |
+
+----
+
+
+
+### Display()
+
+Displays canvas to console
