@@ -1,0 +1,5 @@
+* [SetColor()](https://github.com/k390983/cmd.h/wiki#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
+* [CursorVisibility]()
+* []()
+* []()
+* []()
