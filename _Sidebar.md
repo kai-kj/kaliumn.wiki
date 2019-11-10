@@ -1,3 +1,4 @@
+* [Welcome](https://github.com/k390983/cmd.h/wiki#welcome-to-the-cmdh-wiki)
 * [SetColor](https://github.com/k390983/cmd.h/wiki#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
 * [CursorVisibility](https://github.com/k390983/cmd.h/wiki#cursorvisibility-int-visibility)
 * [SetCursorPosition](https://github.com/k390983/cmd.h/wiki#setcursorposition-int-x-int-y)
