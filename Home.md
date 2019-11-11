@@ -26,6 +26,6 @@ You can easily change the color of the text using [SetColor()](https://github.co
 SetColor(40, 30);
 Printf("Red Foreground, Blue BackGround");
 ```
-These are the color codes used by this function and all other functions in this project:
+These are the color codes used by all functions in this project:
 
 
