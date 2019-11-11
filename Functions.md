@@ -2,29 +2,13 @@
 
 Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
-![cmd_colors](cmd_colors.png)
+| int foreground | 
+| ------------------------------------------- |
+|  ![ColorCode](SetColor.png)  |
 
-| *int* foreground (default: White) |
-| --------------------------------- |
-| 0: Black                          |
-| 1: Blue                           |
-| 2: Green                          |
-| 3: Cyan                           |
-| 4: Red                            |
-| 5: Magenta                        |
-| 6: Yellow                         |
-| 7: White                          |
-
-| *int* background (default: White) |
-| --------------------------------- |
-| 0: Black                          |
-| 1: Blue                           |
-| 2: Green                          |
-| 3: Cyan                           |
-| 4: Red                            |
-| 5: Magenta                        |
-| 6: Yellow                         |
-| 7: White                          |
+| int background| 
+| ------------------------------------------- |
+|  ![ColorCode](SetColor.png)  |
 
 | *int* foreground_intensity (default: False) |
 | ------------------------------------------- |
