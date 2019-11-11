@@ -89,7 +89,7 @@ Changes the screen size, hides the cursor, sets the console encoding to utf-8 an
 
 
 
-### ScreenSize(int width, int height)
+### SetScreenSize(int width, int height)
 Changes the screen size
 
 | int width (default: 0)     |
@@ -102,7 +102,7 @@ Changes the screen size
 
 ----
 
-### ScreenTitle(char title[100])
+### SetScreenTitle(char title[100])
 Changes the screen title
 
 | char title     |
