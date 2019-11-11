@@ -1,6 +1,30 @@
-### Welcome to the cmd.h Wiki!
+# Getting Started
 
-Please link the winmm.dll library (for [mingw](http://www.mingw.org/) add `-lwinmm`).
-Demos are included in the "demos" folder
-See "colors.png" for colors
-Use the Texture Editor included in the "TextureEditor" folder to make sprites
+## Compiling
+
+Include cmd.h with your project and link *winmm* when compiling.
+
+At the top of your c file:
+
+```c
+#include "cmd.h"
+```
+
+When compiling (MinGW):
+
+```
+gcc [file-name].c -o [file-name] -lwinmm
+```
+
+## Basics
+
+### Change the color of the text being printed
+
+You can easily change the color of the text using [SetColor()](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity).
+
+```c
+SetColor(4, 1, 0, 0);
+Printf("Red Foreground, Blue BackGround");
+```
+
+
