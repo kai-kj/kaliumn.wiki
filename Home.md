@@ -85,8 +85,13 @@ Next, load a texture and draw it to the canvas.
 int *newTexture = LoadTexture("texture");
 DrawTexture(newTexture, 5, 10);
 ```
-This will draw the texture to the canvas. The top-left corner of the texture will be positioned at (5, 10).
-
+This will draw the texture to the canvas. The top-left corner of the texture will be positioned at (5, 10).      
+The texture file can be easily made or edited by the [Texture Editor](https://github.com/k390983/cmd.h/wiki/Texture-Editor).
+>**Texture Format**
+>```
+>
+>
+>
 Finally, display the canvas to the screen.
 
 ```c
