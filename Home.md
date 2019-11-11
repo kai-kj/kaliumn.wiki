@@ -77,7 +77,7 @@ Startup(30, 20, "Drawing");
 InitCanvas(30, 20, 71);
 ```
 This will initialize the canvas with a width of 30px and a height of 20px. The background color will be white.    
-Instead of Startup() you can also use SetScreenSize() and SetScreenTitle() but Startup() also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
+Instead of [Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title100) you can also use [SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and [SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreentitlechar-title100) but [Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title100) also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
 
 Next, load a texture and draw it to the canvas.
 
