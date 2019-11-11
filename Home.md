@@ -18,7 +18,7 @@ gcc [file-name].c -o [file-name] -lwinmm
 
 ## Basics
 
-### Change the color of the text being printed
+### Change the text color
 
 You can easily change the color of the text using [SetColor()](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity).
 
