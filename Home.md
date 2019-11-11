@@ -54,7 +54,7 @@ SetScreenTitle("Hello World!");
 
 This sets the screen size to 30 * 20 and the title to *Hello World!*
 
-## Playing Audio
+### Playing Audio
 
 You can play audio using [PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-char-path100-int-repeat), pause it with [PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-char-path100), resume it with [ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-char-path100), and stop it with [StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-char-path100).
 
