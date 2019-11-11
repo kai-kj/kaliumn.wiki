@@ -228,7 +228,7 @@ Initializes canvas to be displayed to the console
 
 Cleans canvas
 
-| int color                   |
+| int color |
 | --------------------------- |
 | background color for canvas |
 
@@ -236,9 +236,9 @@ Cleans canvas
 
 
 
- ### Draw(int *texture, int xPos, int yPos)
+### DrawTexture(int *texture, int xPos, int yPos)
 
- Draws texture to canvas (use between ClearCanvas() and Display())
+Draws texture to canvas
 
 | int *texture     |
 | ---- |
@@ -246,16 +246,62 @@ Cleans canvas
 
 |int xPos      |
 | ---- |
-| x position `(The top left corner is the origin)`  |
+| x position   |
 
 | int yPos     |
 | ---- |
-|x position `(The top left corner is the origin)      |
+|x position       |
 
 ----
 
 
 
+### DrawPixel(int color, int xPos, int yPos)
+Draws individual pixels to canvas
+
+| int color     |
+| ---- |
+| color of pixel     |
+
+|int xPos      |
+| ---- |
+| x position   |
+
+| int yPos     |
+| ---- |
+|x position       |
+
+----
+
+
+
+### DrawPixel(int input[], int color, int xPos, int yPos)
+Draws text to canvas
+
+| int input[]     |
+| ---- |
+| text to be drawn to canvas   |
+
+| int color     |
+| ---- |
+| color of text   |
+
+|int xPos      |
+| ---- |
+| x position  |
+
+| int yPos     |
+| ---- |
+|x position      |
+
 ### Display()
 
 Displays canvas to console
+
+----
+
+
+
+### GetFPS()
+
+Returns current fps.
