@@ -2,7 +2,7 @@
 * [Examples(wip)](https://github.com/k390983/cmd.h/wiki/Examples)
 * [Functions](https://github.com/k390983/cmd.h/wiki/Functions)
   * [SetColor](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
-  * [CursorVisibility](https://github.com/k390983/cmd.h/wiki/Functions#cursorvisibility-int-visibility)
+  * [SetCursorVisibility](https://github.com/k390983/cmd.h/wiki/Functions#setcursorvisibility-int-visibility)
   * [SetCursorPosition](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y)
   * [Startup](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title100)
   * [SetScreenSize](https://github.com/k390983/cmd.h/wiki/Functions#screensizeint-width-int-height)
