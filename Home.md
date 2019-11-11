@@ -43,16 +43,16 @@ This moves the cursor to x = 15, y = 20.
 
 Also you can show/hide the cursor using [SetCursorVisibility()](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y).
 
-### Changing the screen size and title
+### Changing the window size and title
 
-You can change the screen size using [SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and the title using [SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height).
+You can change the window size using [SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and the title using [SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height).
 
 ```c
 SetScreenSize(30, 20);
 SetScreenTitle("Hello World!");
 ```
 
-This sets the screen size to 30 * 20 and the title to *Hello World!*
+This sets the window size to 30 * 20 and the title to *Hello World!*
 
 ### Playing Audio
 
@@ -66,4 +66,29 @@ Sleep(1000);
 ResumeAudio("sound.mp3");
 Sleep(1000);
 StopAudio("sound.mp3");
+```
+
+### Drawing to the screen
+
+First, initialize the canvas and window.
+
+```c
+Startup(30, 20, "Drawing");
+InitCanvas(30, 20, 71);
+```
+This will initialize the canvas with a width of 30px and a height of 20px. The background color will be white.    
+Instead of Startup() you can also use SetScreenSize() and SetScreenTitle() but Startup() also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
+
+Next, load a texture and draw it to the canvas.
+
+```c
+int *newTexture = LoadTexture("texture");
+DrawTexture(newTexture, 5, 10);
+```
+This will draw the texture to the canvas. The top-left corner of the texture will be positioned at (5, 10).
+
+Finally, display the canvas to the screen.
+
+```c
+Display();
 ```
