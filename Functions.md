@@ -275,7 +275,7 @@ Draws individual pixels to canvas
 
 
 
-### DrawPixel(int input[], int color, int xPos, int yPos)
+### DrawText(int input[], int color, int xPos, int yPos)
 Draws text to canvas
 
 | int input[]     |
