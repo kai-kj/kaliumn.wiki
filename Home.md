@@ -87,13 +87,22 @@ DrawTexture(newTexture, 5, 10);
 ```
 This will draw the texture to the canvas. The top-left corner of the texture will be positioned at (5, 10).      
 The texture file can be easily made or edited by the [Texture Editor](https://github.com/k390983/cmd.h/wiki/Texture-Editor).
->**Texture Format**
+>**Texture Format Example**
+I've used "・" as spaces to make it easier to see.
 >```
->
->
->
+>6,・4
+>71・71・71・71・71・71・
+>71・71・40・40・71・71・
+>71・71・40・70・71・71・
+>71・71・71・71・71・71・
+>```
+>This is a  6 * 4 texture with a red square on a white background. 
+
 Finally, display the canvas to the screen.
 
 ```c
 Display();
 ```
+
+You can also draw text using [DrawText()](https://github.com/k390983/cmd.h/wiki/Functions#drawtextint-input-int-color-int-xpos-int-ypos) or individual pixel using [DrawPixel()](https://github.com/k390983/cmd.h/wiki/Functions#drawpixelint-color-int-xpos-int-ypos).    
+When making animations use [CleanCanvas()](https://github.com/k390983/cmd.h/wiki/Functions#cleancanvasint-color) to clean the canvas before drawing the next frame.
