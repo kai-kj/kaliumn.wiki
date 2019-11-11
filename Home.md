@@ -29,3 +29,16 @@ Printf("Red Foreground, Blue BackGround");
 These are the color codes used by all functions in this project:
 
 ![ColorCode](SetColor.png)
+
+### Moving the cursor
+
+You can change the position of the cursor using [SetCursorPosition()](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y).
+
+```c
+SetCursorPosition(15, 20);
+```
+
+This moves the cursor to x = 15, y = 20.
+> (0, 0) is the top-left corner.
+
+Also you can show/hide the cursor using [SetCursorVisibility()](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y).
