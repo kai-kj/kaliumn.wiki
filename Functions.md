@@ -40,7 +40,7 @@ Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft
 
 
 
-### CursorVisibility (int visibility)
+### SetCursorVisibility (int visibility)
 
 Changes console cursor visibility using [SetConsoleCursorInfo()](https://docs.microsoft.com/en-us/windows/console/setconsolecursorinfo) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
