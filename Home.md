@@ -23,8 +23,9 @@ gcc [file-name].c -o [file-name] -lwinmm
 You can easily change the color of the text using [SetColor()](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity).
 
 ```c
-SetColor(4, 1, 0, 0);
+SetColor(40, 30);
 Printf("Red Foreground, Blue BackGround");
 ```
+These are the color codes used by this function and all other functions in this project:
 
 
