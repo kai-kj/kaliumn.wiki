@@ -2,7 +2,7 @@
 
 ## Compiling
 
-Include cmd.h with your project and link *winmm* when compiling.
+Include kaliumn.h with your project and link *winmm* when compiling.
 
 At the top of your c file:
 
