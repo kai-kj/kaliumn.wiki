@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Compiling
 
 Include kaliumn.h with your project and link *winmm* when compiling.
