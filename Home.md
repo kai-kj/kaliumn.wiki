@@ -7,7 +7,7 @@ Include kaliumn.h with your project and link *winmm* when compiling.
 At the top of your c file:
 
 ```c
-#include "cmd.h"
+#include "kaliumn.h"
 ```
 
 When compiling (MinGW):
