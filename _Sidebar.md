@@ -1,4 +1,4 @@
-* [Home](https://github.com/k390983/cmd.h/wiki)
+* [Getting Started](https://github.com/k390983/cmd.h/wiki)
   * [Compiling](https://github.com/k390983/cmd.h/wiki#compiling)
   * [Basics](https://github.com/k390983/cmd.h/wiki#basics)
     * [Change the text color](https://github.com/k390983/cmd.h/wiki#change-the-text-color)
