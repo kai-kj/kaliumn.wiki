@@ -53,6 +53,22 @@ Changes cursor position using [SetConsoleCursorPosition()](https://docs.microsof
 
 
 
+### GetMousePositionX()
+
+Returns x mouse position
+
+----
+
+
+
+### GetMousePositionY()
+
+Returns x mouse position
+
+----
+
+
+
 ### Startup (int width, int height, char title[100])
 
 Changes the screen size, hides the cursor, sets the console encoding to utf-8 and sets the console title

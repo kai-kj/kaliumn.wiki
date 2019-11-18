@@ -11,6 +11,8 @@
   * [SetColor](https://github.com/k390983/kaliumn/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
   * [SetCursorVisibility](https://github.com/k390983/kaliumn/wiki/Functions#setcursorvisibility-int-visibility)
   * [SetCursorPosition](https://github.com/k390983/kaliumn/wiki/Functions#setcursorposition-int-x-int-y)
+  * [GetMousePositionX](https://github.com/k390983/kaliumn/wiki/Functions#getmousepositionx)
+  * [GetMousePositionY](https://github.com/k390983/kaliumn/wiki/Functions#getmousepositiony)
   * [Startup](https://github.com/k390983/kaliumn/wiki/Functions#startup-int-width-int-height-char-title100)
   * [SetScreenSize](https://github.com/k390983/kaliumn/wiki/Functions#setscreensizeint-width-int-height)
   * [SetScreenTitle](https://github.com/k390983/kaliumn/wiki/Functions#setscreentitlechar-title100)
