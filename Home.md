@@ -94,16 +94,15 @@ DrawTexture(newTexture, 5, 10);
 ```
 This will draw the texture to the canvas. The top-left corner of the texture will be positioned at (5, 10).      
 The texture file can be easily made or edited by the [Texture Editor](https://github.com/k390983/cmd.h/wiki/Texture-Editor).
->**Texture Format Example**
-I've used "・" as spaces to make it easier to see.
->```
->6,・4
->71・71・71・71・71・71・
->71・71・40・40・71・71・
->71・71・40・70・71・71・
->71・71・71・71・71・71・
->```
->This is a  6 * 4 texture with a red square on a white background.
+> **Texture Format Example**
+> ```
+> 6,・4
+> 71・71・71・71・71・71・
+> 71・71・40・40・71・71・
+> 71・71・40・70・71・71・
+> 71・71・71・71・71・71・
+> ```
+> This is a  6 * 4 texture with a red square on a white background.
 
 Finally, display the canvas to the screen.
 
