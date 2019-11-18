@@ -2,23 +2,23 @@
 
 Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
-| int foreground | 
+| int foreground |
 | ------------------------------------------- |
-|  ![ColorCode](SetColor.png)  |
+| ![ColorCode](SetColor.png) |
 
-| int background| 
+| int background|
 | ------------------------------------------- |
-|  ![ColorCode](SetColor.png)  |
+| ![ColorCode](SetColor.png) |
 
 | *int* foreground_intensity (default: False) |
 | ------------------------------------------- |
-| 0: False                                    |
-| 1: True                                     |
+| 0: False |
+| 1: True |
 
 | *int* background_intensity (default: False) |
 | ------------------------------------------- |
-| 0: False                                    |
-| 1: True                                     |
+| 0: False |
+| 1: True |
 
 ----
 
@@ -30,8 +30,8 @@ Changes console cursor visibility using [SetConsoleCursorInfo()](https://docs.mi
 
 | *int* visibility (default: Visible) |
 | ----------------------------------- |
-| 0: invisible                        |
-| 1: visible                          |
+| 0: invisible |
+| 1: visible |
 
 ----
 
@@ -43,11 +43,11 @@ Changes cursor position using [SetConsoleCursorPosition()](https://docs.microsof
 
 | *int* x (default: 0) |
 | -------------------- |
-| x coord (>= 0)       |
+| x coord (>= 0) |
 
 | *int* y (default: 0) |
 | -------------------- |
-| y coord (>= 0)       |
+| y coord (>= 0) |
 
 ----
 
@@ -59,11 +59,11 @@ Changes the screen size, hides the cursor, sets the console encoding to utf-8 an
 
 | *int* height (default: 0) |
 | ------------------------- |
-| window height (>= 0)      |
+| window height (>= 0) |
 
 | *int* width (default: 0) |
 | ------------------------ |
-| window width (>= 0)      |
+| window width (>= 0) |
 
 | *char* title  |
 | ------------- |
@@ -76,111 +76,128 @@ Changes the screen size, hides the cursor, sets the console encoding to utf-8 an
 ### SetScreenSize(int width, int height)
 Changes the screen size
 
-| int width (default: 0)     |
+| int width (default: 0) |
 | ---- |
-| window width (characters)     |
+| window width (characters) |
 
-| int height (default: 0)     |
+| int height (default: 0) |
 | ---- |
-| window height (characters)     |
+| window height (characters) |
 
 ----
+
+
 
 ### SetScreenTitle(char title[100])
 Changes the screen title
 
-| char title     |
+| char title |
 | ---- |
-| console title     |
+| console title |
 
 ----
 
 
 
-### PlayAudio (char path[100], int repeat)
+### LoadAudio(char path[100])
+Loads mp3 file to int variable and prepares the sound to be used by other functions
+
+| *char* path[100] |
+| ---- |
+| path to audio file(mp3) |
+
+----
+
+
+
+### PlayAudio (int path[100], int repeat)
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to play sounds.
 
-| *char* path              |
+| *int* path |
 | ------------------------ |
-| path to audio file (mp3) |
+| sound name |
 
 | *int* repeat (default: 0) |
 | ------------------------- |
-| 0: false                  |
-| 1: true                   |
+| 0: false |
+| 1: true |
 
 ----
 
 
 
-### PauseAudio (char path[100])
+### PauseAudio (int path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to pause sounds.
 
-| *char* path              |
+| *int* path |
 | ------------------------ |
-| path to audio file (mp3) |
+| sound name |
 
 ----
 
 
 
-### ResumeAudio (char path[100])
+### ResumeAudio (int path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to resume paused sounds.
 
-| *char* path              |
+| *int* path |
 | ------------------------ |
-| path to audio file (mp3) |
+| sound name |
 
 ----
 
 
 
-### StopAudio (char path[100])
+### StopAudio (int path[100])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to stop paused sounds.
 
-| *char* path              |
+| *int* path |
 | ------------------------ |
-| path to audio file (mp3) |
+| sound name |
 
 ----
 
 
 
-### *LoadTexture(char path[100])
+### LoadTexture(char path[100])
 
-Loads texture to *int to be drawn by Draw()
+Loads texture to int to be drawn by Draw()
 Textures can be drawn using the TextureEditor Tool
 
-> **Texture format** (* = space)
->
-> ```
-> height,*width
->   [pixel 0, 0]*[pixel 1, 0]*[pixel 2, 0]* 
->   [pixel 0, 1]*[pixel 1, 1]*[pixel 2, 1]*  . . .
->   [pixel 0, 2]*[pixel 1, 2]*[pixel 2, 2]* 
->                    .
->                    .
->                    .
-> ```
->
-> | height            |
-> | ----------------- |
-> | height of texture |
->
-> | width            |
-> | ----------------- |
-> | width of texture |
-> 
-> | [pixel x, y]  (99: transparent)                              |
-> | ------------------------------------------------------------ |
-> | color code for pixel `first digit: color` `second digit: intensity` |
->
+<details><summary><b>Texture format</b></summary>
 
-| *char* path             |
+・ = space
+
+```
+height,・width
+[pixel 0, 0]・[pixel 1, 0]・[pixel 2, 0]・
+[pixel 0, 1]・[pixel 1, 1]・[pixel 2, 1]・  . . .
+[pixel 0, 2]・[pixel 1, 2]・[pixel 2, 2]・
+                   .
+                   .
+                   .
+```
+
+| height |
+| ----------------- |
+| height of texture |
+
+| width |
+| ----------------- |
+| width of texture |
+
+| [pixel x, y]  (99: transparent) |
+| ------------------------------------------------------------ |
+| color code for pixel `first digit: color` `second digit: intensity` |
+
+</details>
+<br>
+
+| *char* path |
 | ----------------------- |
 | path to file |
 
@@ -192,17 +209,17 @@ Textures can be drawn using the TextureEditor Tool
 
 Initializes canvas to be displayed to the console
 
-|int width      |
+|int width |
 | ---- |
-|width of canvas      |
+|width of canvas |
 
-|int height      |
+|int height |
 | ---- |
-|height of canvas      |
+|height of canvas |
 
-|int color      |
+|int color |
 | ---- |
-|background color for canvas      |
+|background color for canvas |
 
 ----
 
@@ -220,21 +237,21 @@ Cleans canvas
 
 
 
-### DrawTexture(int *texture, int xPos, int yPos)
+### DrawTexture(int texture, int xPos, int yPos)
 
 Draws texture to canvas
 
-| int *texture     |
+| int texture |
 | ---- |
-| texture to be drawn to canvas     |
+| texture to be drawn to canvas |
 
-|int xPos      |
+|int xPos |
 | ---- |
-| x position   |
+| x position |
 
-| int yPos     |
+| int yPos |
 | ---- |
-|x position       |
+|x position |
 
 ----
 
@@ -243,17 +260,17 @@ Draws texture to canvas
 ### DrawPixel(int color, int xPos, int yPos)
 Draws individual pixels to canvas
 
-| int color     |
+| int color |
 | ---- |
-| color of pixel     |
+| color of pixel |
 
-|int xPos      |
+|int xPos |
 | ---- |
-| x position   |
+| x position |
 
-| int yPos     |
+| int yPos |
 | ---- |
-|x position       |
+|x position |
 
 ----
 
@@ -262,21 +279,21 @@ Draws individual pixels to canvas
 ### DrawText(int input[], int color, int xPos, int yPos)
 Draws text to canvas
 
-| int input[]     |
+| int input[] |
 | ---- |
-| text to be drawn to canvas   |
+| text to be drawn to canvas |
 
-| int color     |
+| int color |
 | ---- |
-| color of text   |
+| color of text |
 
-|int xPos      |
+|int xPos |
 | ---- |
-| x position  |
+| x position |
 
-| int yPos     |
+| int yPos |
 | ---- |
-|x position      |
+|x position |
 
 ### Display()
 

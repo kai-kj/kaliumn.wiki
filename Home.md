@@ -1,4 +1,4 @@
-## Compiling
+<h2 align="center"><b>Compiling</b></h3>
 
 Include kaliumn.h with your project and link *winmm* when compiling.
 
@@ -14,7 +14,7 @@ When compiling (MinGW):
 gcc [file-name].c -o [file-name] -lwinmm
 ```
 
-## Basics
+<h2 align="center"><b>Basics</b></h3>
 
 ### Change the text color
 
@@ -56,6 +56,15 @@ This sets the window size to 30 * 20 and the title to *Hello World!*
 
 You can play audio using [PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-char-path100-int-repeat), pause it with [PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-char-path100), resume it with [ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-char-path100), and stop it with [StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-char-path100).
 
+First, load a mp3 file using [LoadAudio()]().
+
+```c
+int music = LoadAudio("music.mp3");
+
+```
+
+Now you can play, pause resume and stop the audio file.
+
 ```c
 PlayAudio("sound.mp3", 0);
 Sleep(1000);
@@ -94,7 +103,7 @@ I've used "・" as spaces to make it easier to see.
 >71・71・40・70・71・71・
 >71・71・71・71・71・71・
 >```
->This is a  6 * 4 texture with a red square on a white background. 
+>This is a  6 * 4 texture with a red square on a white background.
 
 Finally, display the canvas to the screen.
 
