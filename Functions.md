@@ -1,3 +1,5 @@
+<h2 align="center"><b>Functions</b></h3>
+
 ### SetColor (int foreground, int background, int foreground_intensity, int background_intensity)
 
 Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
