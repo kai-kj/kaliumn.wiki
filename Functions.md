@@ -71,7 +71,7 @@ Returns x mouse position
 
 
 
-### Startup (int width, int height, char title[100])
+### Startup (int width, int height, char title[])
 
 Changes the screen size, hides the cursor, sets the console encoding to utf-8 and sets the console title
 
@@ -106,7 +106,7 @@ Changes the screen size
 
 
 
-### SetScreenTitle(char title[100])
+### SetScreenTitle(char title[])
 Changes the screen title
 
 | char title |
@@ -117,7 +117,7 @@ Changes the screen title
 
 
 
-### LoadAudio(char path[100])
+### LoadAudio(char path[])
 Loads mp3 file to int variable and prepares the sound to be used by other functions
 
 | *char* path[100] |
@@ -128,7 +128,7 @@ Loads mp3 file to int variable and prepares the sound to be used by other functi
 
 
 
-### PlayAudio (int path[100], int repeat)
+### PlayAudio (int path[], int repeat)
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to play sounds.
 
@@ -145,7 +145,7 @@ Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd75716
 
 
 
-### PauseAudio (int path[100])
+### PauseAudio (int path[])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to pause sounds.
 
@@ -157,7 +157,7 @@ Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd75716
 
 
 
-### ResumeAudio (int path[100])
+### ResumeAudio (int path[])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to resume paused sounds.
 
@@ -169,7 +169,7 @@ Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd75716
 
 
 
-### StopAudio (int path[100])
+### StopAudio (int path[])
 
 Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd757161(v%3Dvs.85)) to stop paused sounds.
 
@@ -181,7 +181,7 @@ Uses [mciSendString()](https://docs.microsoft.com/en-us/previousversions/dd75716
 
 
 
-### LoadTexture(char path[100])
+### LoadTexture(char path[])
 
 Loads texture to int to be drawn by Draw()
 Textures can be drawn using the TextureEditor Tool
