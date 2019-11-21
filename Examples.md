@@ -2,6 +2,8 @@
 
 ### Play sound
 
+A simple program that plays/pauses/resumes/stops a mp3 file.
+
 <details><summary>main.c</summary>
 
 ```c
@@ -36,6 +38,11 @@ int main(void)
 </details>
 
 ### Bouncing Ball
+
+A program that renders and animates a texture.   
+**Very high fps**
+
+![](https://github.com/k390983/kaliumn/blob/master/assets/bouncingBall.gif)
 
 <details><summary>main.c</summary>
 
@@ -129,6 +136,10 @@ int main(void)
 
 ### Mouse Position
 
+This program prints the mouse position to the screen.
+
+![](https://github.com/k390983/kaliumn/blob/master/assets/mousePos.gif)
+
 <details><summary>main.c</summary>
 
 ```c
@@ -153,6 +164,10 @@ int main(void)
 </details>
 
 ### Calculator
+
+A simple calculator that uses mouse input.
+
+![](https://github.com/k390983/kaliumn/blob/master/assets/calculator.gif)
 
 <details><summary>main.c</summary>
 
