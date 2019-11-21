@@ -54,9 +54,9 @@ This sets the window size to 30 * 20 and the title to *Hello World!*
 
 ### Playing Audio
 
-You can play audio using [KAL_PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-char-path100-int-repeat), pause it with [KAL_PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-char-path100), resume it with [KAL_ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-char-path100), and stop it with [KAL_StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-char-path100).
+You can play audio using [KAL_PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-char-path-int-repeat), pause it with [KAL_PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-char-path), resume it with [KAL_ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-char-path), and stop it with [KAL_StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-char-path).
 
-First, load a mp3 file using [KAL_LoadAudio()](https://github.com/k390983/kaliumn/wiki/Functions#loadaudiochar-path100).
+First, load a mp3 file using [KAL_LoadAudio()](https://github.com/k390983/kaliumn/wiki/Functions#loadaudiochar-path).
 
 ```c
 int music = KAL_LoadAudio("music.mp3");
@@ -84,7 +84,7 @@ KAL_Startup(30, 20, "Drawing");
 KAL_InitCanvas(30, 20, 71);
 ```
 This will initialize the canvas with a width of 30px and a height of 20px. The background color will be white.    
-Instead of [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title100) you can also use [KAL_SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and [KAL_SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreentitlechar-title100) but [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title100) also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
+Instead of [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title) you can also use [KAL_SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and [KAL_SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreentitlechar-title100) but [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title) also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
 
 Next, load a texture and draw it to the canvas.
 
