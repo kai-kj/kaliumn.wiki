@@ -54,7 +54,7 @@ This sets the window size to 30 * 20 and the title to *Hello World!*
 
 ### Playing Audio
 
-You can play audio using [KAL_PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-char-path-int-repeat), pause it with [KAL_PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-char-path), resume it with [KAL_ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-char-path), and stop it with [KAL_StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-char-path).
+You can play audio using [KAL_PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-int-path-int-repeat), pause it with [KAL_PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-int-path), resume it with [KAL_ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-int-path), and stop it with [KAL_StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-int-path).
 
 First, load a mp3 file using [KAL_LoadAudio()](https://github.com/k390983/kaliumn/wiki/Functions#loadaudiochar-path).
 

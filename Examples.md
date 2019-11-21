@@ -1,5 +1,7 @@
 <h2 align="center"><b>Examples</b></h3>
 
+**※The functions in these examples don't have the `KAL_` namespace.**
+
 ### Play sound
 
 A simple program that plays/pauses/resumes/stops a mp3 file.

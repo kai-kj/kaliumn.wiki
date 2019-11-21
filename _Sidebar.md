@@ -6,7 +6,7 @@
     * [Changing the window size and title](https://github.com/k390983/kaliumn/wiki#changing-the-window-size-and-title)
     * [Playing Audio](https://github.com/k390983/kaliumn/wiki#playing-audio)
     * [Drawing to the screen](https://github.com/k390983/kaliumn/wiki#drawing-to-the-screen)
-* [Examples(wip)](https://github.com/k390983/kaliumn/wiki/Examples)
+* [Examples](https://github.com/k390983/kaliumn/wiki/Examples)
 * [Functions](https://github.com/k390983/kaliumn/wiki/Functions)
   * [SetColor](https://github.com/k390983/kaliumn/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity)
   * [SetCursorVisibility](https://github.com/k390983/kaliumn/wiki/Functions#setcursorvisibility-int-visibility)
