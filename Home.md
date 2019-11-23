@@ -26,7 +26,7 @@ Printf("Red Foreground, Blue BackGround");
 ```
 These are the color codes used by all functions in this project:
 
-!***ColorCode***(SetColor.png)
+![ColorCode](SetColor.png)
 
 ### Moving the cursor
 
