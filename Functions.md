@@ -1,6 +1,10 @@
 <h2 align="center"><b>Functions</b></h3>
 
+<br>
+
 A list of all functions in kaliumn
+
+<br>
 
 ----
 

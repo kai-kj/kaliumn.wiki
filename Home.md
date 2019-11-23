@@ -1,6 +1,6 @@
 <h2 align="center"><b>Compiling</b></h3>
 
-Include kaliumn.h with your project and link *winmm* when compiling.
+Include kaliumn.c and kaliumn.h with your project and link *winmm* when compiling.
 
 At the top of your c file:
 
@@ -18,7 +18,7 @@ gcc [file-name].c kaliumn.c -o [file-name] -lwinmm
 
 ### Change the text color
 
-You can easily change the color of the text using [KAL_SetColor()](https://github.com/k390983/cmd.h/wiki/Functions#setcolor-int-foreground-int-background-int-foreground_intensity-int-background_intensity).
+You can easily change the color of the text using ***KAL_SetColor()***.
 
 ```c
 KAL_SetColor(40, 30);
@@ -26,11 +26,11 @@ Printf("Red Foreground, Blue BackGround");
 ```
 These are the color codes used by all functions in this project:
 
-![ColorCode](SetColor.png)
+!***ColorCode***(SetColor.png)
 
 ### Moving the cursor
 
-You can change the position of the cursor using [KAL_SetCursorPosition()](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y).
+You can change the position of the cursor using ***KAL_SetCursorPosition()***.
 
 ```c
 KAL_SetCursorPosition(15, 20);
@@ -39,11 +39,11 @@ KAL_SetCursorPosition(15, 20);
 This moves the cursor to x = 15, y = 20.
 > (0, 0) is the top-left corner.
 
-Also you can show/hide the cursor using [KAL_SetCursorVisibility()](https://github.com/k390983/cmd.h/wiki/Functions#setcursorposition-int-x-int-y).
+Also you can show/hide the cursor using ***KAL_SetCursorVisibility()***.
 
 ### Changing the window size and title
 
-You can change the window size using [KAL_SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and the title using [KAL_SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height).
+You can change the window size using ***KAL_SetScreenSize()*** and the title using ***KAL_SetScreenTitle()***.
 
 ```c
 KAL_SetScreenSize(30, 20);
@@ -54,9 +54,9 @@ This sets the window size to 30 * 20 and the title to *Hello World!*
 
 ### Playing Audio
 
-You can play audio using [KAL_PlayAudio()](https://github.com/k390983/cmd.h/wiki/Functions#playaudio-int-path-int-repeat), pause it with [KAL_PauseAudio()](https://github.com/k390983/cmd.h/wiki/Functions#pauseaudio-int-path), resume it with [KAL_ResumeAudio()](https://github.com/k390983/cmd.h/wiki/Functions#resumeaudio-int-path), and stop it with [KAL_StopAudio()](https://github.com/k390983/cmd.h/wiki/Functions#stopaudio-int-path).
+You can play audio using ***KAL_PlayAudio()***, pause it with ***KAL_PauseAudio()***, resume it with ***KAL_ResumeAudio()***, and stop it with ***KAL_StopAudio()***.
 
-First, load a mp3 file using [KAL_LoadAudio()](https://github.com/k390983/kaliumn/wiki/Functions#loadaudiochar-path).
+First, load a mp3 file using ***KAL_LoadAudio()***.
 
 ```c
 int music = KAL_LoadAudio("music.mp3");
@@ -84,7 +84,7 @@ KAL_Startup(30, 20, "Drawing");
 KAL_InitCanvas(30, 20, 71);
 ```
 This will initialize the canvas with a width of 30px and a height of 20px. The background color will be white.    
-Instead of [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title) you can also use [KAL_SetScreenSize()](https://github.com/k390983/cmd.h/wiki/Functions#setscreensizeint-width-int-height) and [KAL_SetScreenTitle()](https://github.com/k390983/cmd.h/wiki/Functions#setscreentitlechar-title100) but [KAL_Startup()](https://github.com/k390983/cmd.h/wiki/Functions#startup-int-width-int-height-char-title) also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
+Instead of ***KAL_Startup()*** you can also use ***KAL_SetScreenSize()*** and ***KAL_SetScreenTitle()*** but ***KAL_Startup()*** also hides the cursor, sets the console encoding to utf-8, and disables quick edit.
 
 Next, load a texture and draw it to the canvas.
 
@@ -110,5 +110,5 @@ Finally, display the canvas to the screen.
 KAL_Display();
 ```
 
-You can also draw text using [KAL_DrawText()](https://github.com/k390983/cmd.h/wiki/Functions#drawtextint-input-int-color-int-xpos-int-ypos) or individual pixel using [KAL_DrawPixel()](https://github.com/k390983/cmd.h/wiki/Functions#drawpixelint-color-int-xpos-int-ypos).    
-When making animations use [KAL_CleanCanvas()](https://github.com/k390983/cmd.h/wiki/Functions#cleancanvasint-color) to clean the canvas before drawing the next frame.
+You can also draw text using ***KAL_DrawText()*** or individual pixel using ***KAL_DrawPixel()***.    
+When making animations use ***KAL_CleanCanvas()*** to clean the canvas before drawing the next frame.
