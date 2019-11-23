@@ -13,7 +13,7 @@ A list of all functions in kaliumn
 #### Description
 Sets console text color using [SetConsoleTextAttribute()](https://docs.microsoft.com/en-us/windows/console/setconsoletextattribute) from [windows.h](https://docs.microsoft.com/en-gb/windows/console/)
 
-See [Color Codes]() for colors
+See [Color Codes](https://github.com/k390983/kaliumn/wiki#change-the-text-color) for colors
 
 #### Parameters
 
